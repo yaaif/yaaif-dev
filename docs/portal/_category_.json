@@ -1,0 +1,8 @@
+{
+  "label": "Developer console",
+  "position": 1,
+  "link": {
+    "type": "doc",
+    "id": "connect"
+  }
+}

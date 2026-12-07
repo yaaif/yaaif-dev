@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680" role="img" aria-label="Two outbound paths sequence">
+
+  <defs>
+    <linearGradient id="sqbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7FBFD"/><stop offset="55%" stop-color="#FFFCF7"/><stop offset="100%" stop-color="#FFF8EF"/>
+    </linearGradient>
+    <linearGradient id="sqhdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0C7795"/><stop offset="100%" stop-color="#0A5F78"/>
+    </linearGradient>
+    <linearGradient id="sqcore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D3D4C"/><stop offset="100%" stop-color="#16313D"/>
+    </linearGradient>
+    <filter id="sqshadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="sqaT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1.2 1.2 L8.8 5 L1.2 8.8 Z" fill="#0F7DA8"/>
+    </marker>
+    <marker id="sqaG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1.2 1.2 L8.8 5 L1.2 8.8 Z" fill="#2F8F6B"/>
+    </marker>
+    <marker id="sqaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1.2 1.2 L8.8 5 L1.2 8.8 Z" fill="#E89A3A"/>
+    </marker>
+    <marker id="sqaM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1.2 1.2 L8.8 5 L1.2 8.8 Z" fill="#5B7380"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="680" rx="22" fill="url(#sqbg)"/>
+  <rect x="1" y="1" width="1278" height="678" rx="21" fill="none" stroke="#D5E0E6"/>
+
+  <rect width="1280" height="68" rx="22" fill="url(#sqhdr)"/>
+  <rect x="0" y="44" width="1280" height="24" fill="url(#sqhdr)"/>
+  <g transform="translate(22,19)">
+      <rect width="28" height="28" rx="8.1" fill="#0C7795"/>
+      <path d="M8.1 8.4 L14.0 14.0 L19.9 8.4 M14.0 14.0 V20.2"
+            stroke="#F8FEFF" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="8.1" cy="8.4" r="1.3" fill="#E89A3A"/>
+    </g>
+  <text x="62" y="33" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="0.04em">YAA\F</text>
+  <text x="62" y="51" fill="#D7F3FA" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="500">Two outbound paths</text>
+  <text x="1256" y="40" text-anchor="end" fill="#BFE8F4" font-family="IBM Plex Mono, Menlo, monospace" font-size="11">sequence</text>
+  <text x="24" y="92" fill="#5B7380" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12">Same agent intent: MCP→ERP when an API exists, or control-plane→desktop when only a UI exists.</text>
+
+<rect x="35" y="118" width="110" height="52" rx="12" fill="url(#sqcore)" stroke="#0F7DA8"/><text x="90" y="140" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">User</text><line x1="90" y1="170" x2="90" y2="600" stroke="#D5E0E6" stroke-width="1.6" stroke-dasharray="2 7"/><rect x="35" y="600" width="110" height="28" rx="10" fill="#E7F4F9" stroke="#0F7DA8"/><text x="90" y="619" text-anchor="middle" fill="#0C7795" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">User</text><rect x="215" y="118" width="110" height="52" rx="12" fill="url(#sqcore)" stroke="#0F7DA8"/><text x="270" y="140" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">Agent /</text><text x="270" y="154" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">workflow</text><line x1="270" y1="170" x2="270" y2="600" stroke="#D5E0E6" stroke-width="1.6" stroke-dasharray="2 7"/><rect x="215" y="600" width="110" height="28" rx="10" fill="#E7F4F9" stroke="#0F7DA8"/><text x="270" y="619" text-anchor="middle" fill="#0C7795" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">Agent /</text><rect x="395" y="118" width="110" height="52" rx="12" fill="url(#sqcore)" stroke="#0F7DA8"/><text x="450" y="140" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">MCP</text><text x="450" y="154" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">server</text><line x1="450" y1="170" x2="450" y2="600" stroke="#D5E0E6" stroke-width="1.6" stroke-dasharray="2 7"/><rect x="395" y="600" width="110" height="28" rx="10" fill="#E7F4F9" stroke="#0F7DA8"/><text x="450" y="619" text-anchor="middle" fill="#0C7795" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">MCP</text><rect x="575" y="118" width="110" height="52" rx="12" fill="url(#sqcore)" stroke="#0F7DA8"/><text x="630" y="140" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">ERP</text><text x="630" y="154" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">API</text><line x1="630" y1="170" x2="630" y2="600" stroke="#D5E0E6" stroke-width="1.6" stroke-dasharray="2 7"/><rect x="575" y="600" width="110" height="28" rx="10" fill="#E7F4F9" stroke="#0F7DA8"/><text x="630" y="619" text-anchor="middle" fill="#0C7795" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">ERP</text><rect x="755" y="118" width="110" height="52" rx="12" fill="url(#sqcore)" stroke="#0F7DA8"/><text x="810" y="140" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">Control</text><text x="810" y="154" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">plane</text><line x1="810" y1="170" x2="810" y2="600" stroke="#D5E0E6" stroke-width="1.6" stroke-dasharray="2 7"/><rect x="755" y="600" width="110" height="28" rx="10" fill="#E7F4F9" stroke="#0F7DA8"/><text x="810" y="619" text-anchor="middle" fill="#0C7795" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">Control</text><rect x="935" y="118" width="110" height="52" rx="12" fill="url(#sqcore)" stroke="#0F7DA8"/><text x="990" y="140" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">Desktop</text><text x="990" y="154" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">worker</text><line x1="990" y1="170" x2="990" y2="600" stroke="#D5E0E6" stroke-width="1.6" stroke-dasharray="2 7"/><rect x="935" y="600" width="110" height="28" rx="10" fill="#E7F4F9" stroke="#0F7DA8"/><text x="990" y="619" text-anchor="middle" fill="#0C7795" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">Desktop</text><rect x="1115" y="118" width="110" height="52" rx="12" fill="url(#sqcore)" stroke="#0F7DA8"/><text x="1170" y="140" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">Desktop</text><text x="1170" y="154" text-anchor="middle" fill="#F8FEFF" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">UI</text><line x1="1170" y1="170" x2="1170" y2="600" stroke="#D5E0E6" stroke-width="1.6" stroke-dasharray="2 7"/><rect x="1115" y="600" width="110" height="28" rx="10" fill="#E7F4F9" stroke="#0F7DA8"/><text x="1170" y="619" text-anchor="middle" fill="#0C7795" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">Desktop</text>
+  <path d="M90 200 H270" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#sqaT)"/>
+  <rect x="84.30000000000001" y="182" width="191.39999999999998" height="18" rx="7" fill="#FFFFFF" stroke="#D5E0E6" stroke-opacity="0.6"/>
+  <text x="180.0" y="195" text-anchor="middle" fill="#16313D" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">1 · Chat, schedule, or signal</text>
+<rect x="250" y="224" width="420" height="168" rx="14" fill="#EAF7F1" fill-opacity="0.35" stroke="#2F8F6B" stroke-width="1.5" stroke-dasharray="5 4"/><text x="266" y="246" text-anchor="start" fill="#2F8F6B" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600">Path A · API-backed system of record</text>
+  <path d="M270 270 H450" fill="none" stroke="#2F8F6B" stroke-width="1.8" marker-end="url(#sqaG)"/>
+  <rect x="285.0" y="252" width="150" height="18" rx="7" fill="#FFFFFF" stroke="#D5E0E6" stroke-opacity="0.6"/>
+  <text x="360.0" y="265" text-anchor="middle" fill="#16313D" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">2a · Named tool call</text>
+
+  <path d="M450 310 H630" fill="none" stroke="#2F8F6B" stroke-width="1.8" marker-end="url(#sqaG)"/>
+  <rect x="454.2" y="292" width="171.6" height="18" rx="7" fill="#FFFFFF" stroke="#D5E0E6" stroke-opacity="0.6"/>
+  <text x="540.0" y="305" text-anchor="middle" fill="#16313D" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">3a · Authenticated request</text>
+
+  <path d="M630 350 H450" fill="none" stroke="#2F8F6B" stroke-width="1.8" marker-end="url(#sqaG)"/>
+  <rect x="454.2" y="332" width="171.6" height="18" rx="7" fill="#FFFFFF" stroke="#D5E0E6" stroke-opacity="0.6"/>
+  <text x="540.0" y="345" text-anchor="middle" fill="#16313D" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">4a · Record / confirmation</text>
+
+  <path d="M450 380 H270" fill="none" stroke="#2F8F6B" stroke-width="1.8" marker-end="url(#sqaG)"/>
+  <rect x="285.0" y="362" width="150" height="18" rx="7" fill="#FFFFFF" stroke="#D5E0E6" stroke-opacity="0.6"/>
+  <text x="360.0" y="375" text-anchor="middle" fill="#16313D" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">5a · Tool result</text>
+<rect x="250" y="418" width="960" height="158" rx="14" fill="#FFF1DF" fill-opacity="0.45" stroke="#E89A3A" stroke-width="1.5" stroke-dasharray="5 4"/><text x="266" y="440" text-anchor="start" fill="#E89A3A" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600">Path B · UI-only desktop</text>
+  <path d="M270 470 H810" fill="none" stroke="#E89A3A" stroke-width="1.8" marker-end="url(#sqaA)"/>
+  <rect x="460.8" y="452" width="158.39999999999998" height="18" rx="7" fill="#FFFFFF" stroke="#D5E0E6" stroke-opacity="0.6"/>
+  <text x="540.0" y="465" text-anchor="middle" fill="#16313D" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">2b · Enqueue desktop run</text>
+
+  <path d="M810 510 H990" fill="none" stroke="#E89A3A" stroke-width="1.8" marker-end="url(#sqaA)"/>
+  <rect x="825.0" y="492" width="150" height="18" rx="7" fill="#FFFFFF" stroke="#D5E0E6" stroke-opacity="0.6"/>
+  <text x="900.0" y="505" text-anchor="middle" fill="#16313D" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">3b · Lease run</text>
+
+  <path d="M990 540 H1170" fill="none" stroke="#E89A3A" stroke-width="1.8" marker-end="url(#sqaA)"/>
+  <rect x="1005.0" y="522" width="150" height="18" rx="7" fill="#FFFFFF" stroke="#D5E0E6" stroke-opacity="0.6"/>
+  <text x="1080.0" y="535" text-anchor="middle" fill="#16313D" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">4b · Drive screens</text>
+
+  <path d="M1170 570 H990" fill="none" stroke="#E89A3A" stroke-width="1.8" marker-end="url(#sqaA)"/>
+  <rect x="994.2" y="552" width="171.6" height="18" rx="7" fill="#FFFFFF" stroke="#D5E0E6" stroke-opacity="0.6"/>
+  <text x="1080.0" y="565" text-anchor="middle" fill="#16313D" font-size="10" font-weight="650" font-family="Space Grotesk, sans-serif">5b · Screen state / result</text>
+<g transform="translate(24,640)">
+      <rect width="24" height="24" rx="7.0" fill="#0C7795"/>
+      <path d="M7.0 7.2 L12.0 12.0 L17.0 7.2 M12.0 12.0 V17.3"
+            stroke="#F8FEFF" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="7.0" cy="7.2" r="1.1" fill="#E89A3A"/>
+    </g><text x="56" y="657" text-anchor="start" fill="#5B7380" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600">Prefer Path A when an API exists · Path B when work only lives on a screen</text></svg>

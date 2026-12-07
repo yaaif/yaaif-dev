@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620" role="img" aria-label="End-user architecture">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FCFF"/>
+      <stop offset="55%" stop-color="#FFFCF7"/>
+      <stop offset="100%" stop-color="#FFF8EF"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C3A48"/>
+      <stop offset="100%" stop-color="#16313D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0C7795"/>
+      <stop offset="100%" stop-color="#0A5F78"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0C7795" flood-opacity="0.18"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#5B7380"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#0F7DA8"/>
+    </marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#E89A3A"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#2F8F6B"/>
+    </marker>
+  </defs>
+  <rect width="1180" height="620" rx="22" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1178" height="618" rx="21" fill="none" stroke="#C9D8E0" stroke-width="1"/>
+  <!-- brand header -->
+  <rect x="0" y="0" width="1180" height="64" rx="22" fill="url(#headerGrad)"/>
+  <rect x="0" y="40" width="1180" height="24" fill="url(#headerGrad)"/>
+  
+  <g transform="translate(22,18)">
+    <rect width="28" height="28" rx="8.1" fill="#0C7795"/>
+    <path d="M8.1 8.4 L14.0 14.0 L19.9 8.4 M14.0 14.0 V20.2"
+          stroke="#F8FEFF" stroke-width="2.58" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="8.1" cy="8.4" r="1.3" fill="#E89A3A"/>
+  </g>
+  <text x="60" y="30" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="0.04em">YAA\F</text>
+  <text x="60" y="48" fill="#D7F3FA" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="500">End-user architecture</text>
+  <text x="1156" y="38" text-anchor="end" fill="#BFE8F4" font-family="IBM Plex Mono, Menlo, monospace" font-size="11">architecture</text>
+  <text x="24" y="88" fill="#5B7380" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12">People reach YAA\F through chat, product UI, desktop, or IDE — then MCP or desktop UI.</text>
+
+  <rect x="24" y="108" width="200" height="470" rx="16" fill="#FFFFFF" stroke="#C9D8E0" filter="url(#cardShadow)"/>
+  <rect x="24" y="108" width="6" height="470" rx="3" fill="#E89A3A"/>
+  <text x="42" y="132" fill="#5B7380" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="0.12em">PEOPLE</text>
+
+  <rect x="248" y="108" width="240" height="470" rx="16" fill="#FFFFFF" stroke="#C9D8E0" filter="url(#cardShadow)"/>
+  <rect x="248" y="108" width="6" height="470" rx="3" fill="#0F7DA8"/>
+  <text x="266" y="132" fill="#5B7380" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="0.12em">REACH YAAIF</text>
+
+  <rect x="512" y="108" width="300" height="470" rx="16" fill="#FFFFFF" stroke="#C9D8E0" filter="url(#cardShadow)"/>
+  <rect x="512" y="108" width="6" height="470" rx="3" fill="#0C7795"/>
+  <text x="530" y="132" fill="#5B7380" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="0.12em">INSIDE YAAIF</text>
+
+  <rect x="836" y="108" width="320" height="470" rx="16" fill="#FFFFFF" stroke="#C9D8E0" filter="url(#cardShadow)"/>
+  <rect x="836" y="108" width="6" height="470" rx="3" fill="#2F8F6B"/>
+  <text x="854" y="132" fill="#5B7380" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="0.12em">OUTSIDE</text>
+
+  <rect x="48" y="160" width="152" height="52" rx="12" fill="#FFF1DF" stroke="#E89A3A" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="124.0" y="186.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">End user</text>
+
+  <rect x="48" y="250" width="152" height="52" rx="12" fill="#FFF1DF" stroke="#E89A3A" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="124.0" y="276.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Tenant admin</text>
+
+  <rect x="48" y="340" width="152" height="52" rx="12" fill="#FFF1DF" stroke="#E89A3A" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="124.0" y="366.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Approver</text>
+
+  <rect x="278" y="160" width="180" height="52" rx="12" fill="#E7F4F9" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="368.0" y="179.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Chat / Teams /</text><text x="368.0" y="193.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">email</text>
+
+  <rect x="278" y="230" width="180" height="52" rx="12" fill="#E7F4F9" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="368.0" y="256.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Product UI</text>
+
+  <rect x="278" y="300" width="180" height="52" rx="12" fill="#FFF1DF" stroke="#E89A3A" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="368.0" y="326.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Desktop app</text>
+
+  <rect x="278" y="370" width="180" height="52" rx="12" fill="#E7F4F9" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="368.0" y="396.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">IDE plugin</text>
+
+  <rect x="552" y="170" width="220" height="58" rx="12" fill="url(#coreGrad)" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="662.0" y="199.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Agent + skills</text>
+
+  <rect x="552" y="260" width="100" height="50" rx="12" fill="url(#coreGrad)" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="602.0" y="285.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Guardrails</text>
+
+  <rect x="672" y="260" width="100" height="50" rx="12" fill="url(#coreGrad)" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="722.0" y="285.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Workflow</text>
+
+  <rect x="552" y="350" width="220" height="50" rx="12" fill="url(#coreGrad)" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="662.0" y="375.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Approvals</text>
+
+  <rect x="876" y="170" width="180" height="52" rx="12" fill="#EAF7F1" stroke="#2F8F6B" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="966.0" y="196.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">MCP server</text>
+
+  <rect x="876" y="260" width="180" height="52" rx="12" fill="#EAF7F1" stroke="#2F8F6B" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="966.0" y="286.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">ERP / LOB APIs</text>
+
+  <rect x="876" y="350" width="180" height="52" rx="12" fill="#FFF1DF" stroke="#E89A3A" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="966.0" y="376.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Desktop UI apps</text>
+
+  <g transform="translate(622,450)">
+    <rect width="36" height="36" rx="10.4" fill="#0C7795"/>
+    <path d="M10.4 10.8 L18.0 18.0 L25.6 10.8 M18.0 18.0 V25.9"
+          stroke="#F8FEFF" stroke-width="3.31" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="10.4" cy="10.8" r="1.7" fill="#E89A3A"/>
+  </g><text x="668" y="472" fill="#0C7795" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">YAA\F runtime</text><path d="M200 186 C239.0 186, 239.0 186, 278 186" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/><path d="M200 186 C239.0 186, 239.0 326, 278 326" fill="none" stroke="#E89A3A" stroke-width="1.8" marker-end="url(#arrowAccent)"/><path d="M200 276 C239.0 276, 239.0 256, 278 256" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/><path d="M200 276 C239.0 276, 239.0 396, 278 396" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/><path d="M200 366 C376.0 366, 376.0 375, 552 375" fill="none" stroke="#E89A3A" stroke-width="1.8" marker-end="url(#arrowAccent)"/><path d="M458 186 C505.0 186, 505.0 190, 552 190" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/><path d="M458 256 C505.0 256, 505.0 195, 552 195" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/><path d="M458 396 C505.0 396, 505.0 200, 552 200" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/><path d="M458 326 C505 326, 505 210, 552 210" fill="none" stroke="#E89A3A" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrowAccent)"/><path d="M662 228 L602 260" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/><path d="M662 228 L722 260" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/><path d="M722 310 L722 350" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/><path d="M662 228 L662 350" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/><path d="M772 199 C824.0 199, 824.0 196, 876 196" fill="none" stroke="#2F8F6B" stroke-width="1.8" marker-end="url(#arrowGreen)"/><path d="M772 285 C824.0 285, 824.0 196, 876 196" fill="none" stroke="#2F8F6B" stroke-width="1.8" marker-end="url(#arrowGreen)"/><path d="M966 222 L966 260" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowGreen)"/><path d="M458 326 C667.0 326, 667.0 376, 876 376" fill="none" stroke="#E89A3A" stroke-width="1.8" marker-end="url(#arrowAccent)"/>
+  <g transform="translate(48,560)">
+    <rect width="14" height="14" rx="4" fill="#FFF1DF" stroke="#E89A3A"/>
+    <text x="22" y="12" fill="#5B7380" font-size="11" font-family="Space Grotesk, sans-serif">People / desktop</text>
+    <rect x="140" width="14" height="14" rx="4" fill="#E7F4F9" stroke="#0F7DA8"/>
+    <text x="162" y="12" fill="#5B7380" font-size="11" font-family="Space Grotesk, sans-serif">Channels</text>
+    <rect x="250" width="14" height="14" rx="4" fill="#16313D" stroke="#0F7DA8"/>
+    <text x="272" y="12" fill="#5B7380" font-size="11" font-family="Space Grotesk, sans-serif">YAA\F core</text>
+    <rect x="360" width="14" height="14" rx="4" fill="#EAF7F1" stroke="#2F8F6B"/>
+    <text x="382" y="12" fill="#5B7380" font-size="11" font-family="Space Grotesk, sans-serif">MCP / ERP</text>
+  </g>
+
+</svg>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="340" viewBox="0 0 1180 340" role="img" aria-label="Create from IDE">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FCFF"/>
+      <stop offset="55%" stop-color="#FFFCF7"/>
+      <stop offset="100%" stop-color="#FFF8EF"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C3A48"/>
+      <stop offset="100%" stop-color="#16313D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0C7795"/>
+      <stop offset="100%" stop-color="#0A5F78"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0C7795" flood-opacity="0.18"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#5B7380"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#0F7DA8"/>
+    </marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#E89A3A"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#2F8F6B"/>
+    </marker>
+  </defs>
+  <rect width="1180" height="340" rx="22" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1178" height="338" rx="21" fill="none" stroke="#C9D8E0" stroke-width="1"/>
+  <!-- brand header -->
+  <rect x="0" y="0" width="1180" height="64" rx="22" fill="url(#headerGrad)"/>
+  <rect x="0" y="40" width="1180" height="24" fill="url(#headerGrad)"/>
+  
+  <g transform="translate(22,18)">
+    <rect width="28" height="28" rx="8.1" fill="#0C7795"/>
+    <path d="M8.1 8.4 L14.0 14.0 L19.9 8.4 M14.0 14.0 V20.2"
+          stroke="#F8FEFF" stroke-width="2.58" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="8.1" cy="8.4" r="1.3" fill="#E89A3A"/>
+  </g>
+  <text x="60" y="30" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="0.04em">YAA\F</text>
+  <text x="60" y="48" fill="#D7F3FA" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="500">Create from IDE</text>
+  <text x="1156" y="38" text-anchor="end" fill="#BFE8F4" font-family="IBM Plex Mono, Menlo, monospace" font-size="11">architecture</text>
+  <text x="24" y="88" fill="#5B7380" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12">Same dependency order as Admin UI — plugin creates, you approve and smoke-test.</text>
+
+  <rect x="40" y="130" width="200" height="54" rx="12" fill="#FFF1DF" stroke="#E89A3A" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="140.0" y="150.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">1. Describe use</text><text x="140.0" y="164.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">case</text>
+<path d="M240 157 L266 157" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <rect x="266" y="130" width="200" height="54" rx="12" fill="#E7F4F9" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="366.0" y="150.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">2. Login &amp;</text><text x="366.0" y="164.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">doctor</text>
+<path d="M466 157 L492 157" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <rect x="492" y="130" width="200" height="54" rx="12" fill="#E7F4F9" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="592.0" y="150.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">3. Write plan &amp;</text><text x="592.0" y="164.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">stop</text>
+<path d="M692 157 L718 157" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <rect x="718" y="130" width="200" height="54" rx="12" fill="#FFF1DF" stroke="#E89A3A" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="818.0" y="157.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">4. You approve</text>
+<path d="M918 157 L944 157" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <rect x="944" y="130" width="200" height="54" rx="12" fill="url(#coreGrad)" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="1044.0" y="150.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">5. Create / open</text><text x="1044.0" y="164.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">Scenario</text>
+<path d="M1044 184 V200 H140 V240" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <rect x="40" y="240" width="200" height="54" rx="12" fill="#EAF7F1" stroke="#2F8F6B" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="140.0" y="260.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">6. MCP +</text><text x="140.0" y="274.0" text-anchor="middle" fill="#16313D" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">credentials</text>
+<path d="M240 267 L266 267" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <rect x="266" y="240" width="200" height="54" rx="12" fill="url(#coreGrad)" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="366.0" y="267.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">7. Agents</text>
+<path d="M466 267 L492 267" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <rect x="492" y="240" width="200" height="54" rx="12" fill="url(#coreGrad)" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="592.0" y="260.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">8. Workflows &amp;</text><text x="592.0" y="274.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">HITL</text>
+<path d="M692 267 L718 267" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <rect x="718" y="240" width="200" height="54" rx="12" fill="url(#coreGrad)" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="818.0" y="260.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">9. Skills · map</text><text x="818.0" y="274.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">· reload</text>
+<path d="M918 267 L944 267" fill="none" stroke="#0F7DA8" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+  <rect x="944" y="240" width="200" height="54" rx="12" fill="url(#coreGrad)" stroke="#0F7DA8" stroke-width="1.5" filter="url(#softGlow)"/>
+  <text x="1044.0" y="260.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">10. Apply ·</text><text x="1044.0" y="274.0" text-anchor="middle" fill="#F8FEFF" font-family="Space Grotesk, IBM Plex Sans, Segoe UI, sans-serif" font-size="12" font-weight="600">publish · smoke</text>
+
+  <g transform="translate(40,90)">
+    <rect width="22" height="22" rx="6.4" fill="#0C7795"/>
+    <path d="M6.4 6.6 L11.0 11.0 L15.6 6.6 M11.0 11.0 V15.8"
+          stroke="#F8FEFF" stroke-width="2.02" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="6.4" cy="6.6" r="1.1" fill="#E89A3A"/>
+  </g>
+</svg>
