@@ -3,7 +3,7 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'YAAIF Developers',
+  title: 'YAA\\F Developers',
   tagline: 'Build governed AI into the way your business works.',
   favicon: 'img/favicon.png',
   url: 'https://yaaif.dev',
@@ -12,7 +12,8 @@ const config: Config = {
   projectName: 'yaaif-dev',
   trailingSlash: false,
   onBrokenLinks: 'throw',
-  markdown: { hooks: { onBrokenMarkdownLinks: 'warn' } },
+  markdown: { mermaid: true, hooks: { onBrokenMarkdownLinks: 'warn' } },
+  themes: ['@docusaurus/theme-mermaid'],
   future: { v4: true },
   i18n: { defaultLocale: 'en', locales: ['en'] },
   presets: [
@@ -36,19 +37,20 @@ const config: Config = {
     ],
   ],
   themeConfig: {
+    mermaid: { theme: { light: 'neutral', dark: 'dark' } },
     image: 'img/yaaif-symbol.png',
     metadata: [
       {
         name: 'description',
         content:
-          'YAAIF platform documentation, API collections, and an interactive developer console.',
+          'YAA\\F platform documentation, API collections, and an interactive developer console.',
       },
-      { name: 'theme-color', content: '#071b24' },
+      { name: 'theme-color', content: '#0e141b' },
     ],
     colorMode: { defaultMode: 'light', respectPrefersColorScheme: true },
     navbar: {
-      title: 'YAAIF',
-      logo: { alt: 'YAAIF', src: 'img/yaaif-symbol.png' },
+      title: 'YAA\\F',
+      logo: { alt: 'YAA\\F', src: 'img/yaaif-symbol.png' },
       items: [
         { type: 'docSidebar', sidebarId: 'docsSidebar', position: 'left', label: 'Documentation' },
         { to: '/console', label: 'API Console', position: 'left' },
@@ -89,7 +91,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} YAAIF. Built for developers.`,
+      copyright: `Copyright © ${new Date().getFullYear()} YAA\\F. Built for developers.`,
     },
     prism: {
       theme: prismThemes.github,

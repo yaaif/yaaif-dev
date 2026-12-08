@@ -12,7 +12,17 @@ async function bodyOf(request) {
   const chunks = [];
   for await (const chunk of request) chunks.push(chunk);
   const text = Buffer.concat(chunks).toString('utf8');
+  if (request.headers['content-type']?.includes('application/x-www-form-urlencoded')) {
+    return Object.fromEntries(new URLSearchParams(text));
+  }
   return text ? JSON.parse(text) : {};
+}
+
+let lastNonce = '';
+
+function idToken(nonce) {
+  const encode = (value) => Buffer.from(JSON.stringify(value)).toString('base64url');
+  return `${encode({ alg: 'none', typ: 'JWT' })}.${encode({ nonce })}.signature`;
 }
 
 const server = http.createServer(async (request, response) => {
@@ -35,6 +45,47 @@ const server = http.createServer(async (request, response) => {
       .end(JSON.stringify(value));
   };
 
+  if (url.pathname === '/auth/realms/yaaif/protocol/openid-connect/auth') {
+    lastNonce = url.searchParams.get('nonce') || '';
+    const redirectUri = url.searchParams.get('redirect_uri');
+    if (
+      url.searchParams.get('client_id') !== 'yaaif-dev-console' ||
+      !redirectUri ||
+      url.searchParams.get('code_challenge_method') !== 'S256'
+    ) {
+      send(400, { error: 'invalid_client' });
+      return;
+    }
+    const callback = new URL(redirectUri);
+    callback.searchParams.set('code', 'test-auth-code');
+    callback.searchParams.set('state', url.searchParams.get('state') || '');
+    response.writeHead(302, { Location: callback.toString(), ...headers }).end();
+    return;
+  }
+  if (url.pathname === '/auth/realms/yaaif/protocol/openid-connect/token') {
+    const body = await bodyOf(request);
+    if (
+      body.grant_type !== 'authorization_code' ||
+      body.client_id !== 'yaaif-dev-console' ||
+      body.code !== 'test-auth-code' ||
+      !body.code_verifier ||
+      body.client_secret
+    ) {
+      send(400, {
+        error: 'invalid_grant',
+        error_description: 'Authorization code or PKCE verifier is invalid',
+      });
+      return;
+    }
+    send(200, {
+      access_token: 'test-secret-token',
+      expires_in: 3600,
+      token_type: 'Bearer',
+      scope: 'openid profile email yaaif-platform-api',
+      id_token: idToken(lastNonce),
+    });
+    return;
+  }
   if (url.pathname.endsWith('/api/platform-version')) {
     send(200, { platform_version: '2.0.7', status: 'ready' });
     return;

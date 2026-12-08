@@ -1,7 +1,7 @@
 .home {
   overflow: hidden;
-  background: #f8f8f5;
-  color: #0a202a;
+  background: #fffefa;
+  color: #163241;
 }
 
 .hero {
@@ -9,7 +9,7 @@
   padding: 86px 0 0;
   background:
     radial-gradient(circle at 79% 26%, rgba(17, 177, 166, 0.12), transparent 25%),
-    radial-gradient(circle at 94% 2%, rgba(246, 173, 60, 0.08), transparent 22%), #f8f8f5;
+    radial-gradient(circle at 94% 2%, rgba(246, 173, 60, 0.08), transparent 22%), #fffefa;
 }
 
 .heroGrid {
@@ -61,13 +61,13 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #0ca69a;
+  background: #117aa7;
   box-shadow: 0 0 0 4px rgba(12, 166, 154, 0.1);
 }
 
 .hero h1 {
   margin: 22px 0 22px;
-  color: #09232d;
+  color: #163241;
   font-size: clamp(3.4rem, 5.6vw, 5.35rem);
   font-weight: 560;
   line-height: 0.98;
@@ -76,7 +76,7 @@
 
 .hero h1 em,
 .protocolCopy h2 em {
-  color: #0b8e84;
+  color: #117aa7;
   font-family: Georgia, serif;
   font-weight: 400;
   letter-spacing: -0.055em;
@@ -114,14 +114,14 @@
 }
 
 .primaryAction {
-  border: 1px solid #092b33;
-  background: #092b33;
+  border: 1px solid #117aa7;
+  background: #117aa7;
   color: #fff;
   box-shadow: 0 9px 24px -12px rgba(9, 43, 51, 0.6);
 }
 
 .primaryAction:hover {
-  background: #0d424b;
+  background: #0d6487;
   color: #fff;
   transform: translateY(-2px);
   box-shadow: 0 13px 28px -12px rgba(9, 43, 51, 0.7);
@@ -136,7 +136,7 @@
 .secondaryAction:hover {
   border-color: #a8bcb8;
   background: #fff;
-  color: #092b33;
+  color: #117aa7;
   transform: translateY(-2px);
 }
 
@@ -296,7 +296,7 @@
   height: 30px;
   place-items: center;
   border-radius: 6px;
-  background: #0b8e84;
+  background: #117aa7;
   color: white;
 }
 
@@ -320,7 +320,7 @@
   bottom: -14px;
   left: 0;
   height: 2px;
-  background: #0b8e84;
+  background: #117aa7;
   content: '';
 }
 
@@ -349,7 +349,7 @@
   right: -20px;
   bottom: 0;
   width: 75%;
-  background: #0b232c;
+  background: #161d27;
   border-color: #24404a;
   box-shadow: 0 28px 60px -20px rgba(5, 29, 36, 0.45);
 }
@@ -479,7 +479,7 @@
 .securitySection h2,
 .finalCta h2 {
   margin: 15px 0 0;
-  color: #0a252f;
+  color: #163241;
   font-size: clamp(2.25rem, 4vw, 3.45rem);
   font-weight: 540;
   line-height: 1.06;
@@ -498,14 +498,14 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #087f78;
+  color: #117aa7;
   font-size: 0.82rem;
   font-weight: 600;
 }
 
 .sectionIntro a:hover,
 .protocolCopy > a:hover {
-  color: #055953;
+  color: #0b5572;
   gap: 11px;
 }
 
@@ -524,7 +524,7 @@
   border-right: 1px solid #e0e7e4;
   border-bottom: 1px solid #e0e7e4;
   background: #fff;
-  color: #0a252f;
+  color: #163241;
   transition:
     background 160ms ease,
     transform 160ms ease,
@@ -534,7 +534,7 @@
 .collectionCard:hover {
   z-index: 1;
   background: #f4faf8;
-  color: #0a252f;
+  color: #163241;
   transform: translateY(-4px);
   box-shadow: 0 16px 35px -22px rgba(8, 62, 64, 0.45);
 }
@@ -552,7 +552,7 @@
   border: 1px solid #dbe8e3;
   border-radius: 9px;
   background: #f1f8f5;
-  color: #0b8e84;
+  color: #117aa7;
 }
 .requestCount {
   color: #8a9a9b;
@@ -627,13 +627,13 @@
   font-size: 0.82rem;
 }
 .protocolCopy li svg {
-  color: #0a998c;
+  color: #117aa7;
 }
 .protocolCode {
   overflow: hidden;
   border: 1px solid #203c46;
   border-radius: 12px;
-  background: #0a222c;
+  background: #161d27;
   box-shadow: 0 35px 70px -35px rgba(5, 29, 36, 0.5);
 }
 .codeHeader {
@@ -702,7 +702,7 @@
   place-items: center;
   border: 1px solid #c8ded4;
   border-radius: 50%;
-  color: #0a8c7f;
+  color: #117aa7;
   background: rgba(255, 255, 255, 0.5);
 }
 .securitySection h2 {
@@ -732,7 +732,7 @@
   font-size: 0.76rem;
 }
 .securityPoints svg {
-  color: #15947f;
+  color: #117aa7;
 }
 
 .finalCta {
@@ -760,7 +760,7 @@
   border: 1px solid #cfe0da;
   border-radius: 50%;
   background: #edf6f2;
-  color: #0a8d82;
+  color: #117aa7;
   box-shadow:
     0 0 0 11px #f3f7f4,
     0 0 0 12px #e6ece8;

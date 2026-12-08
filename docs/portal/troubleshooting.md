@@ -15,6 +15,12 @@ A CORS failure often looks like an unreachable server in browser JavaScript. Con
 
 Browsers block active mixed content. Use an HTTPS platform URL, run the developer portal locally for local development, or copy the cURL command. Do not solve this by disabling TLS verification in a shared installation.
 
+## Keycloak sign-in is blocked or rejected
+
+The **Get token** flow opens `/auth/realms/yaaif/protocol/openid-connect/auth` in a popup, then exchanges the returned code at the token endpoint with a PKCE verifier. Allow popups for this site and confirm that `yaaif-dev-console` has the exact `/console/auth/callback` URL for this portal origin. The token endpoint must also permit CORS from this origin.
+
+A state or nonce mismatch means the callback did not belong to the current sign-in attempt. Start again from the console. An unknown or expired transaction means the popup took too long or was opened previously; it cannot be replayed. An RBAC or tenant error after successful sign-in is a separate authorization issue.
+
 ## 401 Unauthorized
 
 Check that the token is unexpired and intended for the selected interface. User/OIDC tokens, `ymp-` platform keys, inbound MCP OAuth tokens, AI gateway keys, and service-to-service credentials are not interchangeable. Confirm the expected auth header in the request description.

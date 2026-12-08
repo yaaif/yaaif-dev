@@ -1,6 +1,6 @@
 ---
 sidebar_position: 0
-title: YAAIF developer documentation
+title: YAA\\F developer documentation
 description: Build, connect, and test with the YAAIF platform.
 ---
 

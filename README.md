@@ -1,4 +1,4 @@
-# YAAIF Developers
+# YAA\\F Developers
 
 The standalone developer portal for [yaaif.dev](https://yaaif.dev): current YAAIF platform documentation, curated REST/MCP/A2A collections, and a Postman-style browser console for testing your own installation.
 
@@ -8,7 +8,9 @@ The standalone developer portal for [yaaif.dev](https://yaaif.dev): current YAAI
 - A self-contained snapshot of the YAAIF `v2.0.7` platform guides and selected API references.
 - 23 curated requests across getting started, identity, agents/skills, workflows, chat/MCP, and A2A.
 - Editable URL, query, headers, JSON/text body, environment variables, and authentication.
+- OpenCode-style public OIDC sign-in through **Get token**, using Authorization Code + PKCE S256, state and nonce validation, a same-origin popup callback, and memory-only access tokens.
 - Direct browser `fetch` with response body/headers, status, duration, size, session history, cancellation, and a 30-second timeout.
+- Mermaid diagrams rendered as responsive SVG in the synced architecture guides.
 - Memory-only credentials, redacted request previews, and cURL exports that use `$YAAIF_TOKEN` instead of the entered secret.
 - Explicit confirmation for POST, PUT, PATCH, and DELETE operations.
 - Light/dark themes and responsive desktop/mobile workspaces.
@@ -34,13 +36,24 @@ npm run build
 npm run serve
 ```
 
-The static output is written to `build/` and can be hosted on any HTTPS static host. `static/CNAME` contains `yaaif.dev` for hosts that support CNAME-based custom domains. DNS and production hosting are configured separately from this repository.
+The static output is written to `build/` and can be hosted on any HTTPS static host. `static/CNAME` contains `yaaif.dev` for hosts that support CNAME-based custom domains.
+
+## Container and Kubernetes deployment
+
+The multi-stage `Dockerfile` builds the Docusaurus site and serves it with a non-root Nginx image on port 8080. It includes SPA fallback routing, immutable asset caching, health checks, and security headers.
+
+```bash
+docker build --platform linux/amd64 -t ghcr.io/yaaif/yaaif-dev:local .
+docker run --rm -p 8080:8080 ghcr.io/yaaif/yaaif-dev:local
+```
+
+The BeezLabs `azure-centralindia-yaaif-prod` deployment uses the `yaaif-dev` namespace, two replicas, Traefik, cert-manager, and `https://yaaif.dev`. Its environment chart is in `beezlabs-org/helm-charts` at `yaaif-dev/envs/azure-centralindia-yaaif-prod`, and Argo CD discovers it from `beezlabs-org/k8s-landscape-appsets/product/yaaif-dev.yaml`. The image tag in `values.yaml` is immutable for each deployment.
 
 ## Use the API console
 
 1. Open **API Console**.
 2. Enter the origin of your YAAIF installation, such as `https://platform.example.com`.
-3. Enter a tenant ID and choose the authentication scheme required by the selected route.
+3. Enter a tenant ID and choose the authentication scheme required by the selected route. With bearer auth, **Get token** starts public OIDC sign-in through the `yaaif-dev-console` client—no client secret is used.
 4. Choose a collection request and replace variables such as `{{agentId}}` or `{{publicationId}}`.
 5. Send the request and inspect the live response.
 
@@ -79,7 +92,7 @@ npm run test:e2e       # six end-to-end scenarios against the built site
 npm audit
 ```
 
-The Playwright configuration starts the production site on `127.0.0.1:3217` and a local mock YAAIF server on `127.0.0.1:4100`. Tests cover navigation, tenant/auth headers, JSON responses, 401 and CORS failures, secret non-persistence, safe cURL, MCP, A2A, mutation confirmation, and mobile layout. No real installation or credential is used.
+The Playwright configuration starts the production site on `127.0.0.1:3217` and a local mock YAAIF/Keycloak server on `127.0.0.1:4100`. Tests cover navigation, tenant/auth headers, public OIDC + PKCE sign-in, JSON responses, 401 and CORS failures, secret non-persistence, safe cURL, MCP, A2A, Mermaid SVG rendering, mutation confirmation, and mobile layout. No real installation or credential is used.
 
 CI runs the same checks on pushes to `main` and pull requests.
 

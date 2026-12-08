@@ -26,6 +26,19 @@ Enter the tenant ID used by your installation. Authenticated requests add `X-Ten
 
 A `ymp-` key is not a universal management API credential. See [Platform API keys](../reference/platform-api-keys.md) for its scope and route restrictions.
 
+### Sign in directly with Keycloak
+
+With **Bearer token** selected, choose **Get token** to start the same public-browser OIDC pattern used by OpenCode and the YAAIF IDE clients. The default public client is `yaaif-dev-console`, the realm is `yaaif`, and the default scopes are `openid profile email yaaif-platform-api`.
+
+1. Confirm the realm, public client ID, and scopes, then select **Continue to Keycloak**.
+2. Sign in as yourself in the popup. The console never sees your password or a client secret.
+3. Keycloak returns an authorization code to `/console/auth/callback`. The callback exchanges it with a PKCE S256 verifier and a nonce; there is no client-secret exchange.
+4. The access token fills the bearer credential field and shows its remaining lifetime. Send requests with your normal tenant membership and RBAC.
+
+The public client has no service account, offline-access grant, or internal S2S privileges. Only the exact development and production callback URLs are registered. An administrator must add any other portal origin and `/console/auth/callback` explicitly rather than using a wildcard.
+
+The short-lived transaction state and PKCE verifier are held temporarily for the callback and then removed. Access tokens are not written to local storage, session storage, cookies, or the URL. If the popup is blocked, allow popups for this site and start again.
+
 ## 4. Send and inspect
 
 Choose a collection request, replace variables such as `{{agentId}}`, and select **Send request**. The response pane shows HTTP status, elapsed time, size, headers, and a formatted body. POST, PUT, PATCH, and DELETE requests require confirmation because they can change your installation.

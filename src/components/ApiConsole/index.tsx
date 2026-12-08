@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from '@docusaurus/Link';
 import { useLocation } from '@docusaurus/router';
 import {
@@ -15,6 +15,7 @@ import {
   EyeOff,
   Globe2,
   History,
+  KeyRound,
   LoaderCircle,
   LockKeyhole,
   Play,
@@ -43,6 +44,7 @@ import type {
   ResponseRecord,
 } from '@site/src/api/types';
 import KeyValueEditor from './KeyValueEditor';
+import TokenDialog from './TokenDialog';
 import styles from './styles.module.css';
 
 const defaultSettings: ConnectionSettings = {
@@ -88,6 +90,9 @@ export default function ApiConsole() {
   const [confirmMutation, setConfirmMutation] = useState(false);
   const [showCredential, setShowCredential] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [tokenDialogOpen, setTokenDialogOpen] = useState(false);
+  const [tokenExpiresAt, setTokenExpiresAt] = useState<number | null>(null);
+  const [now, setNow] = useState(() => Date.now());
   const abortRef = useRef<AbortController | null>(null);
   const confirmButtonRef = useRef<HTMLButtonElement | null>(null);
 
@@ -130,6 +135,12 @@ export default function ApiConsole() {
   }, [confirmMutation]);
 
   useEffect(() => () => abortRef.current?.abort(), []);
+
+  useEffect(() => {
+    if (!tokenExpiresAt) return;
+    const interval = window.setInterval(() => setNow(Date.now()), 30_000);
+    return () => window.clearInterval(interval);
+  }, [tokenExpiresAt]);
 
   const activeVariables = useMemo(() => {
     const source = [
@@ -208,6 +219,17 @@ export default function ApiConsole() {
     }
   };
 
+  const closeTokenDialog = useCallback(() => setTokenDialogOpen(false), []);
+  const handleToken = useCallback((token: { accessToken: string; expiresIn: number }) => {
+    setSettings((current) => ({
+      ...current,
+      authMode: 'bearer',
+      credential: token.accessToken,
+    }));
+    setTokenExpiresAt(Date.now() + token.expiresIn * 1000);
+    setTokenDialogOpen(false);
+  }, []);
+
   const clearSession = () => {
     abortRef.current?.abort();
     setSettings(defaultSettings);
@@ -216,12 +238,17 @@ export default function ApiConsole() {
     setResponse(null);
     setError('');
     setShowCredential(false);
+    setTokenExpiresAt(null);
+    setTokenDialogOpen(false);
   };
 
   const setAuthMode = (authMode: AuthMode | 'inherit') =>
     setDraft((current) => ({ ...current, auth: authMode }));
   const currentDefinition = selected.definition;
   const visibleResponseHeaders = response?.headers ?? [];
+  const tokenMinutes = tokenExpiresAt
+    ? Math.max(0, Math.round((tokenExpiresAt - now) / 60_000))
+    : null;
 
   return (
     <div className={styles.console}>
@@ -286,33 +313,53 @@ export default function ApiConsole() {
           </select>
         </label>
         {settings.authMode !== 'none' && (
-          <label className={styles.credentialField}>
-            <span>
-              Credential <small>memory only</small>
-            </span>
-            <div className={styles.secretInput}>
-              <LockKeyhole size={13} />
-              <input
-                type={showCredential ? 'text' : 'password'}
-                value={settings.credential}
-                onChange={(event) => setSettings({ ...settings, credential: event.target.value })}
-                placeholder={
-                  settings.authMode === 'bearer' ? 'Access token or bearer key' : 'ymp-…'
-                }
-                autoComplete="off"
-                data-lpignore="true"
-                spellCheck={false}
-              />
-              <button
-                type="button"
-                onClick={() => setShowCredential(!showCredential)}
-                aria-label={showCredential ? 'Hide credential' : 'Show credential'}
-                title={showCredential ? 'Hide credential' : 'Show credential'}
-              >
-                {showCredential ? <EyeOff size={14} /> : <Eye size={14} />}
-              </button>
+          <div className={styles.credentialField}>
+            <div className={styles.credentialWithButton}>
+              <label>
+                <span>
+                  Credential{' '}
+                  <small>
+                    {tokenMinutes !== null ? `OIDC · ${tokenMinutes}m left` : 'memory only'}
+                  </small>
+                </span>
+                <div className={styles.secretInput}>
+                  <LockKeyhole size={13} />
+                  <input
+                    type={showCredential ? 'text' : 'password'}
+                    value={settings.credential}
+                    onChange={(event) => {
+                      setSettings({ ...settings, credential: event.target.value });
+                      setTokenExpiresAt(null);
+                    }}
+                    placeholder={
+                      settings.authMode === 'bearer' ? 'Access token or bearer key' : 'ymp-…'
+                    }
+                    autoComplete="off"
+                    data-lpignore="true"
+                    spellCheck={false}
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setShowCredential(!showCredential)}
+                    aria-label={showCredential ? 'Hide credential' : 'Show credential'}
+                    title={showCredential ? 'Hide credential' : 'Show credential'}
+                  >
+                    {showCredential ? <EyeOff size={14} /> : <Eye size={14} />}
+                  </button>
+                </div>
+              </label>
+              {settings.authMode === 'bearer' && (
+                <button
+                  type="button"
+                  className={styles.getTokenButton}
+                  onClick={() => setTokenDialogOpen(true)}
+                  title="Sign in with Keycloak using the public developer-console OIDC client and PKCE"
+                >
+                  <KeyRound size={13} /> Get token
+                </button>
+              )}
             </div>
-          </label>
+          </div>
         )}
         <label
           className={styles.tenantToggle}
@@ -792,6 +839,10 @@ export default function ApiConsole() {
           )}
         </section>
       </div>
+
+      {tokenDialogOpen && (
+        <TokenDialog baseUrl={settings.baseUrl} onClose={closeTokenDialog} onToken={handleToken} />
+      )}
 
       {confirmMutation && (
         <div

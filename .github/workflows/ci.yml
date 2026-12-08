@@ -37,6 +37,9 @@ jobs:
       - name: Run browser tests
         run: npm run test:e2e
 
+      - name: Verify production container
+        run: docker build -t yaaif-dev:ci .
+
       - name: Upload browser failure artifacts
         if: failure()
         uses: actions/upload-artifact@v6

@@ -1,14 +1,14 @@
 .console {
-  --console-bg: #f3f5f3;
+  --console-bg: #edf4f7;
   --panel: #ffffff;
-  --panel-soft: #f7f9f7;
-  --ink: #173039;
-  --muted: #718288;
-  --faint: #93a1a5;
-  --line: #dde4e1;
-  --line-soft: #e9eeeb;
-  --teal: #087f78;
-  --teal-soft: #eaf5f2;
+  --panel-soft: #f5f9fb;
+  --ink: #163241;
+  --muted: #496979;
+  --faint: #6f8996;
+  --line: #c1d8e1;
+  --line-soft: #dce9ef;
+  --teal: #117aa7;
+  --teal-soft: #e1f1f7;
   --mono: 'IBM Plex Mono', monospace;
   display: flex;
   height: calc(100vh - var(--ifm-navbar-height));
@@ -21,16 +21,16 @@
 }
 
 :global([data-theme='dark']) .console {
-  --console-bg: #08171e;
-  --panel: #0e2028;
-  --panel-soft: #11262e;
-  --ink: #dce8e8;
-  --muted: #91a6ab;
-  --faint: #6f878e;
-  --line: #293c43;
-  --line-soft: #20343b;
-  --teal: #43c8bd;
-  --teal-soft: #12342f;
+  --console-bg: #0e141b;
+  --panel: #161d27;
+  --panel-soft: #1b2531;
+  --ink: #f3f6fb;
+  --muted: #a6b2bf;
+  --faint: #8495a3;
+  --line: #3b4654;
+  --line-soft: #2b3744;
+  --teal: #23c8f6;
+  --teal-soft: #153443;
 }
 
 .consoleHeader {
@@ -63,7 +63,7 @@
   place-items: center;
   border-radius: 7px;
   background: #0a2c35;
-  color: #64d2c8;
+  color: #23c8f6;
 }
 .consoleTitle > div {
   gap: 12px;
@@ -527,7 +527,7 @@
   padding: 0 10px;
   border: 0;
   border-radius: 4px;
-  background: #087f78;
+  background: #117aa7;
   color: #fff;
   font: inherit;
   font-size: 0.65rem;
@@ -535,7 +535,7 @@
   cursor: pointer;
 }
 .sendButton:hover {
-  background: #066c66;
+  background: #0d6487;
 }
 .sendButton > span {
   margin-left: 3px;
@@ -753,7 +753,7 @@
   border: 1px solid var(--line);
   border-radius: 6px;
   outline: 0;
-  background: #0c232c;
+  background: #161d27;
   color: #bcd2d5;
   font-family: var(--mono);
   font-size: 0.64rem;
@@ -893,7 +893,7 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 6px;
-  background: #0c232c;
+  background: #161d27;
 }
 .responseBodyTools {
   display: flex;
@@ -1132,6 +1132,198 @@
   display: none;
 }
 
+.credentialWithButton {
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+}
+.credentialWithButton > label {
+  min-width: 0;
+  flex: 1;
+}
+.getTokenButton {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 31px;
+  padding: 0 9px;
+  border: 1px solid var(--teal);
+  border-radius: 5px;
+  background: var(--teal-soft);
+  color: var(--teal);
+  font: inherit;
+  font-size: 0.58rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.getTokenButton:hover {
+  background: var(--teal);
+  color: var(--panel);
+}
+.tokenDialog {
+  width: min(510px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+}
+.tokenDialogIcon {
+  display: grid;
+  width: 45px;
+  height: 45px;
+  place-items: center;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: var(--teal-soft);
+  color: var(--teal);
+}
+.tokenDialog .dialogKicker {
+  color: var(--teal);
+}
+.tokenEndpoint {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 17px 0;
+  padding: 11px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel-soft);
+}
+.tokenEndpoint > span {
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 0.48rem;
+  letter-spacing: 0.08em;
+}
+.tokenEndpoint code {
+  overflow-wrap: anywhere;
+  color: var(--muted);
+  font-size: 0.54rem;
+  line-height: 1.55;
+}
+.tokenFormGrid {
+  display: grid;
+  grid-template-columns: 0.65fr 1.35fr;
+  gap: 10px;
+}
+.tokenDialog label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.tokenDialog label > span {
+  color: var(--muted);
+  font-size: 0.61rem;
+}
+.tokenDialog label small {
+  margin-left: 4px;
+  color: var(--faint);
+  font-size: 0.5rem;
+}
+.tokenDialog label input {
+  width: 100%;
+  height: 35px;
+  min-width: 0;
+  padding: 0 9px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  outline: 0;
+  background: var(--panel-soft);
+  color: var(--ink);
+  font: inherit;
+  font-family: var(--mono);
+  font-size: 0.59rem;
+}
+.tokenDialog label input:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 2px rgba(8, 127, 120, 0.08);
+}
+.tokenSecretField,
+.tokenScopeField {
+  margin-top: 13px;
+}
+.tokenDialog .secretInput input {
+  padding-right: 30px;
+  padding-left: 29px;
+}
+.tokenDialog .secretInput button {
+  height: 27px;
+}
+.pkcePoints {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 15px;
+}
+.pkcePoints > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 0.58rem;
+}
+.pkcePoints svg {
+  color: var(--teal);
+}
+.tokenRbacNote {
+  margin: 14px 0 0;
+  padding: 10px;
+  border-radius: 5px;
+  background: var(--teal-soft);
+  color: var(--muted);
+  font-size: 0.56rem;
+  line-height: 1.55;
+}
+.tokenError {
+  margin-top: 13px;
+  padding: 10px;
+  border: 1px solid #e7c6bc;
+  border-radius: 5px;
+  background: #fff7f3;
+  color: #9e4f40;
+  font-size: 0.6rem;
+  line-height: 1.55;
+}
+.tokenCurlRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 13px;
+}
+.tokenCurlRow button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--teal);
+  font: inherit;
+  font-size: 0.56rem;
+  cursor: pointer;
+}
+.tokenCurlRow > span {
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 0.46rem;
+}
+.dialogActions .getTokenSubmit {
+  border-color: var(--teal);
+  background: var(--teal);
+  color: var(--panel);
+}
+.dialogActions .getTokenSubmit:hover {
+  background: #0d6487;
+}
+.dialogActions button:disabled,
+.dialogClose:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
 .dialogBackdrop {
   position: fixed;
   z-index: 1000;
@@ -1244,6 +1436,258 @@
 }
 .dialogActions .confirmSend:hover {
   background: #8d4c20;
+}
+
+.console {
+  font-size: 0.85rem;
+}
+.consoleHeader {
+  flex-basis: 64px;
+}
+.consoleTitle h1 {
+  font-size: 1.05rem;
+}
+.consoleTitle > div > span,
+.environmentLabel,
+.paneHeading,
+.editorSectionTitle,
+.responseHeader,
+.dialogKicker {
+  font-size: 0.65rem;
+}
+.directBadge,
+.headerGuide,
+.clearButton {
+  font-size: 0.74rem;
+}
+.environmentBar {
+  flex-basis: 94px;
+}
+.environmentBar label > span {
+  font-size: 0.69rem;
+}
+.environmentBar label small {
+  font-size: 0.61rem;
+}
+.environmentBar input,
+.environmentBar select,
+.authEditor select {
+  height: 36px;
+  border-radius: 7px;
+  font-size: 0.74rem;
+}
+.environmentBar .tenantToggle > span {
+  font-size: 0.68rem;
+}
+.getTokenButton {
+  height: 36px;
+  border-radius: 7px;
+  font-size: 0.69rem;
+}
+.paneHeading {
+  flex-basis: 46px;
+}
+.collectionSearch {
+  flex-basis: 36px;
+}
+.collectionSearch input {
+  font-size: 0.74rem;
+}
+.collectionToggle {
+  font-size: 0.76rem;
+}
+.collectionToggle small {
+  font-size: 0.63rem;
+}
+.requestList button {
+  padding: 8px 6px;
+  font-size: 0.73rem;
+}
+.method {
+  font-size: 0.57rem;
+}
+.sidebarSafety p {
+  font-size: 0.65rem;
+}
+.sidebarSafety strong {
+  font-size: 0.67rem;
+}
+.requestHeading h2 {
+  font-size: 1.15rem;
+}
+.requestBreadcrumb {
+  font-size: 0.62rem;
+}
+.docsLink {
+  font-size: 0.69rem;
+}
+.requestDescription {
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+.urlEditor {
+  flex-basis: 44px;
+  border-radius: 8px;
+}
+.urlEditor > select,
+.urlEditor > input {
+  font-size: 0.73rem;
+}
+.sendButton,
+.stopButton {
+  min-width: 104px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+}
+.sendButton > span {
+  font-size: 0.58rem;
+}
+.mutationNotice {
+  font-size: 0.65rem;
+}
+.requestTabs,
+.responseTabs {
+  flex-basis: 44px;
+}
+.requestTabs button,
+.responseTabs button {
+  height: 43px;
+  font-size: 0.71rem;
+}
+.requestTabs button small {
+  font-size: 0.56rem;
+}
+.editorSectionTitle small {
+  font-size: 0.58rem;
+}
+.kvRow input:not(.kvCheck),
+.variableGrid input {
+  height: 36px;
+  font-size: 0.69rem;
+}
+.kvHead {
+  font-size: 0.56rem;
+}
+.addRowButton {
+  font-size: 0.68rem;
+}
+.autoHeader {
+  font-size: 0.65rem;
+}
+.bodyEditor {
+  font-size: 0.73rem;
+}
+.authEditor > label > span {
+  font-size: 0.7rem;
+}
+.authExplanation strong {
+  font-size: 0.72rem;
+}
+.authExplanation p,
+.authEditor > a {
+  font-size: 0.67rem;
+}
+.requestFooter {
+  flex-basis: 42px;
+  font-size: 0.64rem;
+}
+.requestFooter button {
+  font-size: 0.65rem;
+}
+.responseStats {
+  font-size: 0.62rem;
+}
+.responseBodyTools {
+  flex-basis: 38px;
+  font-size: 0.59rem;
+}
+.responseBodyTools button {
+  font-size: 0.62rem;
+}
+.responseBody pre {
+  font-size: 0.72rem;
+}
+.responseHeaders > div {
+  font-size: 0.68rem;
+}
+.responseHeaders code {
+  font-size: 0.67rem;
+}
+.responseEmpty h3 {
+  font-size: 0.9rem;
+}
+.responseEmpty p {
+  font-size: 0.72rem;
+}
+.emptyHint {
+  font-size: 0.64rem;
+}
+.errorCard strong {
+  font-size: 0.8rem;
+}
+.errorCard p {
+  font-size: 0.7rem;
+}
+.errorCard a {
+  font-size: 0.67rem;
+}
+.historyDock,
+.historyNotice {
+  font-size: 0.62rem;
+}
+.historyList strong {
+  font-size: 0.68rem;
+}
+.historyList small {
+  font-size: 0.57rem;
+}
+.historyList time {
+  font-size: 0.56rem;
+}
+.mobileTabs button {
+  font-size: 0.72rem;
+}
+.confirmDialog > p {
+  font-size: 0.77rem;
+}
+.confirmTarget span,
+.confirmTarget code {
+  font-size: 0.65rem;
+}
+.confirmDialog .confirmAdvice {
+  font-size: 0.68rem;
+}
+.dialogActions button {
+  font-size: 0.72rem;
+}
+.tokenEndpoint > span {
+  font-size: 0.58rem;
+}
+.tokenEndpoint code {
+  font-size: 0.65rem;
+}
+.tokenDialog label > span {
+  font-size: 0.69rem;
+}
+.tokenDialog label small {
+  font-size: 0.6rem;
+}
+.tokenDialog label input {
+  height: 39px;
+  font-size: 0.7rem;
+}
+.pkcePoints > span,
+.tokenRbacNote {
+  font-size: 0.65rem;
+}
+.tokenError {
+  font-size: 0.69rem;
+}
+.tokenCurlRow button {
+  font-size: 0.64rem;
+}
+.tokenCurlRow > span {
+  font-size: 0.55rem;
 }
 
 @media (max-width: 1280px) {
@@ -1458,5 +1902,12 @@
   }
   .confirmDialog {
     padding: 24px;
+  }
+  .tokenFormGrid {
+    grid-template-columns: 1fr;
+  }
+  .tokenCurlRow {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }

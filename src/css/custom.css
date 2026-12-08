@@ -5,50 +5,50 @@
 :root {
   --ifm-font-family-base: 'Space Grotesk Variable', sans-serif;
   --ifm-font-family-monospace: 'IBM Plex Mono', monospace;
-  --ifm-color-primary: #087f78;
-  --ifm-color-primary-dark: #07726c;
-  --ifm-color-primary-darker: #066c66;
-  --ifm-color-primary-darkest: #055953;
-  --ifm-color-primary-light: #098c84;
-  --ifm-color-primary-lighter: #0a968d;
-  --ifm-color-primary-lightest: #0cafa5;
-  --ifm-background-color: #f8f8f5;
-  --ifm-navbar-background-color: rgba(248, 248, 245, 0.9);
-  --ifm-footer-background-color: #071b24;
+  --ifm-color-primary: #117aa7;
+  --ifm-color-primary-dark: #0f6d95;
+  --ifm-color-primary-darker: #0d6487;
+  --ifm-color-primary-darkest: #0b5572;
+  --ifm-color-primary-light: #138abb;
+  --ifm-color-primary-lighter: #1497c9;
+  --ifm-color-primary-lightest: #1aa4d8;
+  --ifm-background-color: #fffefa;
+  --ifm-navbar-background-color: rgba(255, 254, 250, 0.9);
+  --ifm-footer-background-color: #0e141b;
   --ifm-heading-font-family: 'Space Grotesk Variable', sans-serif;
   --ifm-heading-font-weight: 600;
   --ifm-code-font-size: 90%;
-  --ifm-global-radius: 8px;
-  --ifm-link-color: #087f78;
-  --ifm-link-hover-color: #055953;
+  --ifm-global-radius: 10px;
+  --ifm-link-color: #117aa7;
+  --ifm-link-hover-color: #0b5572;
   --ifm-navbar-height: 72px;
-  --ifm-navbar-shadow: 0 1px 0 rgba(7, 27, 36, 0.08);
-  --docusaurus-highlighted-code-line-bg: rgba(8, 127, 120, 0.08);
-  --yaaif-ink: #0a202a;
-  --yaaif-muted: #5b6d73;
-  --yaaif-paper: #f8f8f5;
-  --yaaif-line: #dfe5e2;
-  --yaaif-teal: #10b8ad;
+  --ifm-navbar-shadow: 0 1px 0 rgba(22, 50, 65, 0.08);
+  --docusaurus-highlighted-code-line-bg: rgba(17, 122, 167, 0.08);
+  --yaaif-ink: #163241;
+  --yaaif-muted: #496979;
+  --yaaif-paper: #fffefa;
+  --yaaif-line: #c1d8e1;
+  --yaaif-teal: #117aa7;
   --yaaif-orange: #f6ad3c;
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #34c8bd;
-  --ifm-color-primary-dark: #25b4aa;
-  --ifm-color-primary-darker: #1da79e;
-  --ifm-color-primary-darkest: #158a83;
-  --ifm-color-primary-light: #4ed3ca;
-  --ifm-color-primary-lighter: #62dbd3;
-  --ifm-color-primary-lightest: #86e5df;
-  --ifm-background-color: #0b1921;
-  --ifm-navbar-background-color: rgba(11, 25, 33, 0.92);
-  --ifm-link-color: #4ed3ca;
-  --ifm-link-hover-color: #86e5df;
-  --docusaurus-highlighted-code-line-bg: rgba(52, 200, 189, 0.1);
-  --yaaif-ink: #e7f0ef;
-  --yaaif-muted: #9db0b4;
-  --yaaif-paper: #0b1921;
-  --yaaif-line: #263941;
+  --ifm-color-primary: #23c8f6;
+  --ifm-color-primary-dark: #1eb4e5;
+  --ifm-color-primary-darker: #1aa4d2;
+  --ifm-color-primary-darkest: #168fb8;
+  --ifm-color-primary-light: #55d5f8;
+  --ifm-color-primary-lighter: #79dff9;
+  --ifm-color-primary-lightest: #9ce8fb;
+  --ifm-background-color: #0e141b;
+  --ifm-navbar-background-color: rgba(14, 20, 27, 0.92);
+  --ifm-link-color: #55d5f8;
+  --ifm-link-hover-color: #9ce8fb;
+  --docusaurus-highlighted-code-line-bg: rgba(35, 200, 246, 0.1);
+  --yaaif-ink: #f3f6fb;
+  --yaaif-muted: #a6b2bf;
+  --yaaif-paper: #0e141b;
+  --yaaif-line: #3b4654;
 }
 
 html {
@@ -160,6 +160,20 @@ body {
   border-radius: 10px;
 }
 
+.theme-doc-markdown .docusaurus-mermaid-container {
+  overflow-x: auto;
+  padding: 1rem;
+  border: 1px solid var(--yaaif-line);
+  border-radius: 10px;
+  background: var(--ifm-card-background-color);
+  text-align: center;
+}
+
+.theme-doc-markdown .docusaurus-mermaid-container svg {
+  max-width: 100%;
+  height: auto;
+}
+
 .docMainContainer {
   background: var(--yaaif-paper);
 }
@@ -184,6 +198,56 @@ body:has(.console-page) footer {
   color: var(--yaaif-muted);
   font-family: var(--ifm-font-family-monospace);
   font-size: 0.75rem;
+}
+
+.auth-callback {
+  display: flex;
+  min-height: calc(100vh - var(--ifm-navbar-height));
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 2rem;
+  background: var(--yaaif-paper);
+  color: var(--yaaif-ink);
+  text-align: center;
+}
+
+.auth-callback > svg {
+  margin-bottom: 1rem;
+  color: var(--ifm-color-primary);
+}
+
+.auth-callback h1 {
+  margin-bottom: 0.75rem;
+  font-size: 1.6rem;
+}
+
+.auth-callback p {
+  max-width: 34rem;
+  color: var(--yaaif-muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.auth-callback button {
+  margin-top: 1rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--yaaif-line);
+  border-radius: 7px;
+  background: var(--ifm-color-primary);
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.auth-callback-spinner {
+  animation: auth-callback-spin 1s linear infinite;
+}
+
+@keyframes auth-callback-spin {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 @media (max-width: 996px) {

@@ -107,8 +107,8 @@ export default function Home(): ReactNode {
   );
   return (
     <Layout
-      title="YAAIF Developers — Build, connect, and test"
-      description="YAAIF platform documentation, curated API collections, and a secure browser-based request console for REST, MCP, and A2A."
+      title="YAA\F Developers — Build, connect, and test"
+      description="YAA\F platform documentation, curated API collections, and a secure browser-based request console for REST, MCP, and A2A."
     >
       <main className={styles.home}>
         <section className={styles.hero}>
@@ -116,7 +116,7 @@ export default function Home(): ReactNode {
           <div className={styles.heroInner}>
             <div className={styles.heroCopy}>
               <div className={styles.eyebrow}>
-                <span /> THE YAAIF DEVELOPER PLATFORM
+                <span /> THE YAA\F DEVELOPER PLATFORM
               </div>
               <h1>
                 Build beyond
