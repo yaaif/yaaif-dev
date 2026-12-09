@@ -16,7 +16,7 @@ test('home, synced docs, and console deep links work together', async ({ page })
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'Build beyond the prompt.' })).toBeVisible();
   await expect(page.locator('.navbar__title')).toHaveText('YAA\\F');
-  await expect(page.locator('footer')).toContainText('Beezlabs US Inc. All rights reserved.');
+  await expect(page.locator('footer')).toContainText('BeezLabs US Inc. All rights reserved.');
   expect(await page.title()).toContain('YAA\\F Developers');
   const themeToggle = page.getByRole('button', { name: /Switch between dark and light mode/ });
   const themeModeBefore = await themeToggle.getAttribute('aria-label');

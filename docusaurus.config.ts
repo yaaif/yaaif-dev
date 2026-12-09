@@ -91,7 +91,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Beezlabs US Inc. All rights reserved.`,
+      copyright: `Copyright © ${new Date().getFullYear()} BeezLabs US Inc. All rights reserved.`,
     },
     prism: {
       theme: prismThemes.github,
